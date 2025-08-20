@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App background */
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+
+body {
+  @apply bg-white text-gray-900 dark:bg-[#0b0d14] dark:text-gray-100 min-h-screen;
+  background-image:
+    radial-gradient(24rem 24rem at 10% -10%, rgba(99,102,241,0.25), transparent 60%),
+    radial-gradient(24rem 24rem at 110% 10%, rgba(236,72,153,0.20), transparent 60%),
+    radial-gradient(60rem 60rem at 50% -30%, rgba(59,130,246,0.10), transparent 70%);
+  background-attachment: fixed;
+}
+
+a { @apply underline; }
+
+/* Glass card utility */
+.glass {
+  @apply bg-white/70 dark:bg-white/5 backdrop-blur-xl border border-white/40 dark:border-white/10 shadow-soft;
+}
+
+/* Buttons */
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium transition
+         bg-gray-900 text-white hover:opacity-90 active:opacity-80 dark:bg-white dark:text-gray-900;
+}
+.btn-outline {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium transition
+         border border-gray-300/70 dark:border-white/20 hover:bg-gray-50 dark:hover:bg-white/10;
+}
+
+/* Inputs */
+.input {
+  @apply w-full rounded-xl border border-gray-300/70 dark:border-white/20 bg-white/60 dark:bg-white/5 px-3 py-2 outline-none;
+}
